@@ -1,0 +1,23 @@
+name: discrete_signal_flutter
+description: Discrete-Time Signal Simulator - Flutter Version
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.68.0
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  math_expressions: ^2.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
